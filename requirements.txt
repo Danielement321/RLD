@@ -1,0 +1,7 @@
+accelerate==1.15.0
+datasets==4.4.2
+lm-eval[ifeval,math]==0.4.13
+peft==0.21.2
+pyarrow>=22
+safetensors>=0.6
+transformers==4.57.1

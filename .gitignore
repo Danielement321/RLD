@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.cache/
+.env
+.env.*
+logs/
+*.log
+*.safetensors
+pytorch_model*.bin
+adapter_model*.bin
+train_saves
+.vscode/
